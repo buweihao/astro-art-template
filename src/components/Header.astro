@@ -1,0 +1,62 @@
+---
+const links = [
+  ['首页', '/'],
+  ['产品', '/products/'],
+  ['关于', '/about/'],
+  ['联系', '/contact/'],
+];
+---
+
+<header>
+  <div class="frame nav">
+    <a class="brand" href="/">buweihao</a>
+    <nav>
+      {links.map(([label, href]) => <a href={href}>{label}</a>)}
+    </nav>
+  </div>
+</header>
+
+<style>
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: color-mix(in srgb, var(--paper) 92%, white);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .nav {
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .brand {
+    font-size: 1.25rem;
+    font-weight: 950;
+    text-decoration: none;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px;
+  }
+
+  nav a {
+    border-radius: 999px;
+    padding: 10px 12px;
+    color: var(--muted);
+    font-size: 0.92rem;
+    font-weight: 800;
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    background: var(--canvas);
+    color: var(--ink);
+  }
+</style>

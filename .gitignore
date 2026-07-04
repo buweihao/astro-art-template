@@ -34,10 +34,6 @@ lerna-debug.log*
 *.sln
 *.sw?
 
-# Package manager lock files (keep pnpm-lock.yaml as it's already tracked)
-# package-lock.json
-# yarn.lock
-
 # wrangler files
 .wrangler
 .dev.vars*

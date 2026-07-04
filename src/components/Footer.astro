@@ -1,0 +1,51 @@
+<footer>
+  <div class="frame foot">
+    <div>
+      <strong>buweihao</strong>
+      <p>以艺术展陈方式呈现清洁、补水、防晒、抗衰护肤产品。</p>
+    </div>
+    <div class="links">
+      <a href="mailto:buweihao@qq.com">buweihao@qq.com</a>
+      <a href="https://baidu.com" target="_blank" rel="noreferrer">baidu.com</a>
+    </div>
+  </div>
+</footer>
+
+<style>
+  footer {
+    border-top: 1px solid var(--line);
+    background: var(--canvas);
+  }
+
+  .foot {
+    display: grid;
+    gap: 24px;
+    padding: 36px 0;
+  }
+
+  p {
+    max-width: 560px;
+    margin: 8px 0 0;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-weight: 850;
+  }
+
+  .links a {
+    color: var(--sage);
+    text-decoration: none;
+  }
+
+  @media (min-width: 760px) {
+    .foot {
+      grid-template-columns: 1fr auto;
+      align-items: center;
+    }
+  }
+</style>
